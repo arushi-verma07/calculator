@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unique Calculator</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <div class="top">
+
+            <h2>CALCULATOR</h2>
+
+            <div class="icon"></div>
+
+        </div>
+
+        <input type="text" id="a" readonly>
+
+        <div class="buttons">
+
+            <input type="button" value="C"
+                class="clear" onclick="clr()">
+
+            <input type="button" value="DEL"
+                class="delete" onclick="del()">
+
+            <input type="button" value="%"
+                class="operator" onclick="pick('%')">
+
+            <input type="button" value="/"
+                class="operator" onclick="pick('/')">
+
+            <input type="button" value="7" onclick="pick(7)">
+            <input type="button" value="8" onclick="pick(8)">
+            <input type="button" value="9" onclick="pick(9)">
+
+            <input type="button" value="*"
+                class="operator" onclick="pick('*')">
+
+            <input type="button" value="4" onclick="pick(4)">
+            <input type="button" value="5" onclick="pick(5)">
+            <input type="button" value="6" onclick="pick(6)">
+
+            <input type="button" value="-"
+                class="operator" onclick="pick('-')">
+
+            <input type="button" value="1" onclick="pick(1)">
+            <input type="button" value="2" onclick="pick(2)">
+            <input type="button" value="3" onclick="pick(3)">
+
+            <input type="button" value="+"
+                class="operator" onclick="pick('+')">
+
+            <input type="button" value="0"
+                class="zero" onclick="pick(0)">
+
+            <input type="button" value="."
+                onclick="pick('.')">
+
+            <input type="button" value="="
+                class="equal" onclick="solve()">
+
+        </div>
+
+    </div>
+
+    <script src="script.js" defer>
+
+
+    </script>
+
+</body>
+</html>
